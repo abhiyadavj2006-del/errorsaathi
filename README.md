@@ -1,5 +1,5 @@
 # ErrorSaathi
-Coding errors ko simple Hindi/Hinglish me samjho — Python, JavaScript, C++, Java.
-42 error patterns, hint ladder (3 level: hint, gehara hint, fix), language auto-detect,
-Hindi voice (browser TTS), dark/light mode, history (browser me hi), copy fix.
-No login, free, error browser ke bahar nahi jata.
+Coding errors simple Hindi/Hinglish ya English me — Python, JavaScript, C++, Java, C, SQL, HTML.
+74 patterns, hint ladder (3 level), language auto-detect, photo OCR (Tesseract, browser me hi), code line highlight,
+quiz mode + score, daily streak, share result, examples library search, Hindi voice, dark/light, history, PWA offline.
+No login, free, error browser ke bahar nahi jata. Deploy: index.html + sw.js + manifest.webmanifest + icon.svg (GitHub Pages).
